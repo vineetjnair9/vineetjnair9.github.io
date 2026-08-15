@@ -166,15 +166,15 @@ Authors: Shreyas Patankar, Carrol Xia, **Vineet J Nair**, Mushri Alsahli
 
 # Submitted papers (under review)
 
-- **Vineet Nair**, Morteza Vahid Ghavidel, & Anuradha Annaswamy. “Dynamic resource coordination can increase grid hosting capacity to support more renewables, storage, and electrified load growth.” (2026) ([arXiv Preprint](http://arxiv.org/abs/2604.02170){:target="_blank"})
-- **Vineet Nair**. “Multiobjective optimization-based design & dispatch of islanded, hybrid microgrids for remote, off-grid communities in sub-Saharan Africa.” Revise & resubmit to *Energy Conversion and Management* (2025) ([arXiv Preprint](https://arxiv.org/abs/2604.06371){:target="_blank"})
-- **Vineet Nair**. “Enhanced physics-informed neural networks and neural operators for transient simulations of high-order power grid dynamics” (2026).
+- Layla Araiinejad*, & **Vineet Nair***," Nuclear fusion for AI: A pathway to power data centers sustainably." Submitted to *Energy & Climate Change*. ([arXiv Preprint](https://arxiv.org/abs/2608.10454){:target="_blank"})
+- Peer Brigger, **Vineet Nair**, & Anuradha Annaswamy. “Understanding the role and value of battery storage in renewables-rich distribution grids under uncertainty and different market paradigms.” ([arXiv Preprint](https://arxiv.org/abs/2607.23968){:target="_blank"})
+- **Vineet Nair**, Morteza Vahid Ghavidel, & Anuradha Annaswamy. “Dynamic resource coordination can increase grid hosting capacity to support more renewables, storage, and electrified load growth.” ([arXiv Preprint](http://arxiv.org/abs/2604.02170){:target="_blank"})
+- **Vineet Nair**. “Multiobjective optimization-based design & dispatch of islanded, hybrid microgrids for remote, off-grid communities in sub-Saharan Africa.” Revise & resubmit to *Applied Soft Computing* ([arXiv Preprint](https://arxiv.org/abs/2604.06371){:target="_blank"})
+- **Vineet Nair**. “Enhanced physics-informed neural networks and neural operators for transient simulations of high-order power grid dynamics”.
 
 # Working papers (in progress)
 
-- Layla Araiinejad*, **Vineet Nair**, “The potential for nuclear fusion to sustainably & reliably power AI data centers.”
-- Peer Brigger, **Vineet Nair**, & Anuradha Annaswamy. “Optimization, valuation, and pricing of battery storage in renewables-rich distribution grids under uncertainty & different market paradigms.”
 - Danielle Knutson, **Vineet Nair**, & Anuradha Annaswamy. “Understanding technical & socioeconomic drivers behind the spatial distribution & heterogeneity of distributed energy resources in California."
-- **Vineet Nair**, Jesús Rodríguez-Molina, Juan Garbajosa, & Anuradha Annaswamy, “Blockchain-enabled energy price formation in local electricity market via energy traceability with Smart Contracts.” In preparation for IEEE Internet of Things.
+- **Vineet Nair**, Jesús Rodríguez-Molina, Juan Garbajosa, & Anuradha Annaswamy, “Blockchain-enabled energy price formation in local electricity market via energy traceability with Smart Contracts.” In preparation for _IEEE Internet of Things_.
 - **Vineet Nair**. “Techno-economic analysis of low-carbon data centers in the Middle East & North Africa.”
 - Luca Hartmann, **Vineet Nair**, & Anuradha Annaswamy, “Circuit-aware distributed model predictive voltage control for distribution grids.”
