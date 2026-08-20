@@ -166,10 +166,10 @@ Authors: Shreyas Patankar, Carrol Xia, **Vineet J Nair**, Mushri Alsahli
 
 # Submitted papers (under review)
 
-- Layla Araiinejad* & **Vineet Nair**," Nuclear fusion for AI: A pathway to power data centers sustainably." Submitted to *Energy & Climate Change*. | [arXiv Preprint](https://arxiv.org/abs/2608.10454){:target="_blank"}
-- Peer Brigger, **Vineet Nair**, & Anuradha Annaswamy. “Understanding the role and value of battery storage in renewables-rich distribution grids under uncertainty and different market paradigms.” | [arXiv Preprint](https://arxiv.org/abs/2607.23968){:target="_blank"}
-- **Vineet Nair**, Morteza Vahid Ghavidel, & Anuradha Annaswamy. “Dynamic resource coordination can increase grid hosting capacity to support more renewables, storage, and electrified load growth.” | [arXiv Preprint](http://arxiv.org/abs/2604.02170){:target="_blank"}
-- **Vineet Nair**. “Multiobjective optimization-based design & dispatch of islanded, hybrid microgrids for remote, off-grid communities in sub-Saharan Africa.” Revise & resubmit to *Applied Soft Computing*. | [arXiv Preprint](https://arxiv.org/abs/2604.06371){:target="_blank"}
+- Layla Araiinejad & **Vineet Nair**," Nuclear fusion for AI: A pathway to power data centers sustainably." Submitted to *Energy & Climate Change*. ([arXiv Preprint](https://arxiv.org/abs/2608.10454){:target="_blank"})
+- Peer Brigger, **Vineet Nair**, & Anuradha Annaswamy. “Understanding the role and value of battery storage in renewables-rich distribution grids under uncertainty and different market paradigms.” ([arXiv Preprint](https://arxiv.org/abs/2607.23968){:target="_blank"})
+- **Vineet Nair**, Morteza Vahid Ghavidel, & Anuradha Annaswamy. “Dynamic coordination of distributed energy resources expands grid hosting capacity for renewables, storage, and electrified loads.” ([arXiv Preprint](http://arxiv.org/abs/2604.02170){:target="_blank"})
+- **Vineet Nair**. “Multiobjective optimization-based design & dispatch of islanded, hybrid microgrids for remote, off-grid communities in sub-Saharan Africa.” Revise & resubmit to *Applied Soft Computing*. ([arXiv Preprint](https://arxiv.org/abs/2604.06371){:target="_blank"})
 - **Vineet Nair**. “Enhanced physics-informed neural networks and neural operators for transient simulations of high-order power grid dynamics”.
 
 # Working papers (in progress)
